@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#e73570" />
+
+    <title>Our 2027 ❤️</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="hearts">💕 ❤️ 💗 💖 💕</div>
+
+    <!-- BACKGROUND MUSIC -->
+    <audio
+      id="backgroundMusic"
+      src="assets/music.mp3"
+      loop
+      preload="auto"
+    ></audio>
+
+    <!-- MUSIC CONTROL -->
+    <button
+      id="musicToggle"
+      class="music-toggle"
+      type="button"
+      aria-label="Turn music on"
+    >
+      🔇 Music Off
+    </button>
+
+    <!-- SCREEN 1: WELCOME -->
+    <main id="welcome" class="page welcome-card">
+      <div class="heart">💝</div>
+
+      <h1>Hey Tanu Darling ❤️</h1>
+
+      <h2>Are you ready?</h2>
+
+      <p>I have a little surprise waiting for you...</p>
+
+      <div class="buttons">
+        <button id="yesBtn">YES ❤️</button>
+        <button id="noBtn">NO 🙈</button>
+      </div>
+
+      <p id="message"></p>
+
+      <small>Made with love, just for you ❤️</small>
+    </main>
+
+    <!-- SCREEN 2: THE SURPRISE -->
+    <section id="surprise" class="page hidden">
+      <div class="surprise-container">
+        <div class="sparkle">✨ 💖 ✨</div>
+
+        <div class="gift-icon">🎁</div>
+
+        <h1>Hey Tanu Darling! ❤️</h1>
+
+        <h2>There's a Surprise for You!</h2>
+
+        <p>
+          I've prepared something special just for you. Are you ready to see it?
+          🥹
+        </p>
+
+        <button id="fireworksBtn">Let's Celebrate 2027 🎆</button>
+      </div>
+    </section>
+
+    <!-- SCREEN 3: NEW YEAR WISH AND FIREWORKS -->
+    <section id="celebration" class="page hidden">
+      <canvas id="fireworksCanvas"></canvas>
+
+      <div id="fireworksMessage">
+        <div class="sparkle">✨ 💖 ✨</div>
+
+        <h1>HAPPY NEW YEAR 2027</h1>
+
+        <h2>My Dearest Tanu Darling ❤️</h2>
+
+        <p>
+          May this year bring you endless happiness, beautiful smiles and
+          countless reasons to shine.
+          <br /><br />
+          I don't know what 2027 has waiting for us, but I know one thing...
+          <br /><br />
+          I want you in every beautiful moment. ❤️
+        </p>
+
+        <h2>Another year, still choosing you. ♾️</h2>
+
+        <button id="exploreBtn">Open Our Memories 💌</button>
+      </div>
+    </section>
+
+    <!-- SCREEN 4: OUR MEMORIES -->
+    <section id="memories" class="page hidden">
+      <div class="memory-container">
+        <h1>Our Beautiful Memories ❤️</h1>
+
+        <p>Every picture holds a little piece of my heart.</p>
+
+        <div class="gallery">
+          <div class="photo">
+            <img src="assets/photo1.jpg" alt="Our memory" />
+            <p>A moment to remember ❤️</p>
+          </div>
+
+          <div class="photo">
+            <img src="assets/photo2.jpg" alt="Our memory" />
+            <p>My favourite person 🥹</p>
+          </div>
+
+          <div class="photo">
+            <img src="assets/photo3.jpg" alt="Our memory" />
+            <p>More beautiful memories 💕</p>
+          </div>
+        </div>
+
+        <button id="letterBtn">Read My Letter 💌</button>
+      </div>
+    </section>
+
+    <!-- SCREEN 5: LOVE LETTER -->
+    <section id="letter" class="page hidden">
+      <div class="letter-container">
+        <div class="envelope">💌</div>
+
+        <h1>My Dearest Tanu Darling ❤️</h1>
+
+        <div class="letter-paper">
+          <p>My Love,</p>
+
+          <p>
+            As we step into 2027, I just want you to know how special you are to
+            me.
+          </p>
+
+          <p>
+            Thank you for being a beautiful part of my life. Your smile, your
+            presence and even our little moments mean more to me than words can
+            explain.
+          </p>
+
+          <p>
+            I don't know what this new year has planned for us, but I promise to
+            keep making beautiful memories with you.
+          </p>
+
+          <p>
+            No matter how many years pass, I want to keep choosing you, making
+            you smile and reminding you how precious you are.
+          </p>
+
+          <p>Another year, still choosing you. ♾️</p>
+
+          <h3>Forever yours ❤️</h3>
+        </div>
+
+        <button id="promisesBtn">12 Promises for You 💗</button>
+      </div>
+    </section>
+
+    <!-- SCREEN 6: TWELVE PROMISES -->
+    <section id="promises" class="page hidden">
+      <div class="promises-container">
+        <h1>12 Promises for You ❤️</h1>
+
+        <p>One promise for every month of our beautiful year.</p>
+
+        <div class="promise-grid">
+          <div class="promise-card">
+            <span>🌸 JANUARY</span>
+            <p>I promise to make you smile every single day.</p>
+          </div>
+
+          <div class="promise-card">
+            <span>💗 FEBRUARY</span>
+            <p>I promise to remind you how special you are.</p>
+          </div>
+
+          <div class="promise-card">
+            <span>🌷 MARCH</span>
+            <p>I promise to listen to you, even on difficult days.</p>
+          </div>
+
+          <div class="promise-card">
+            <span>🦋 APRIL</span>
+            <p>I promise to create beautiful memories with you.</p>
+          </div>
+
+          <div class="promise-card">
+            <span>💕 MAY</span>
+            <p>I promise to support your dreams.</p>
+          </div>
+
+          <div class="promise-card">
+            <span>🌹 JUNE</span>
+            <p>I promise to appreciate all the little things about you.</p>
+          </div>
+
+          <div class="promise-card">
+            <span>✨ JULY</span>
+            <p>I promise to stand beside you through ups and downs.</p>
+          </div>
+
+          <div class="promise-card">
+            <span>🥹 AUGUST</span>
+            <p>I promise to never stop making you feel loved.</p>
+          </div>
+
+          <div class="promise-card">
+            <span>❤️ SEPTEMBER</span>
+            <p>I promise to choose understanding over arguments.</p>
+          </div>
+
+          <div class="promise-card">
+            <span>🌙 OCTOBER</span>
+            <p>I promise to make ordinary days feel special.</p>
+          </div>
+
+          <div class="promise-card">
+            <span>🎀 NOVEMBER</span>
+            <p>I promise to keep growing with you.</p>
+          </div>
+
+          <div class="promise-card">
+            <span>♾️ DECEMBER</span>
+            <p>I promise to keep choosing you, always.</p>
+          </div>
+        </div>
+
+        <h2 class="final-message">Another year, still choosing you. ♾️</h2>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
